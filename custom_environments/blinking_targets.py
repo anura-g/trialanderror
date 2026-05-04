@@ -112,8 +112,9 @@ class BlinkingTargets(gymnasium.Env):
             self.window_initialized = False 
 
 
-bt = BlinkingTargets(render_mode="human")
+if __name__ == "__main__": 
+    bt = BlinkingTargets(render_mode="human")
 
-while True:
-    bt.handle_input()
-    bt.render()
+    while True:
+        bt.handle_input()
+        bt.render()
